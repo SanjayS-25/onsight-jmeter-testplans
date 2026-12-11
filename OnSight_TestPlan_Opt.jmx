@@ -803,7 +803,7 @@
         </collectionProp>
       </Arguments>
       <hashTree/>
-      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables_50 User">
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables_50 User" enabled="false">
         <collectionProp name="Arguments.arguments">
           <elementProp name="user1" elementType="Argument">
             <stringProp name="Argument.name">user1</stringProp>
@@ -1183,7 +1183,7 @@
         </collectionProp>
       </Arguments>
       <hashTree/>
-      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables_100 User" enabled="false">
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables_100 User">
         <collectionProp name="Arguments.arguments">
           <elementProp name="user1" elementType="Argument">
             <stringProp name="Argument.name">user1</stringProp>
