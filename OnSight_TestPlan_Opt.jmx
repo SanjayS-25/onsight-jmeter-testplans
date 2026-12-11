@@ -9750,7 +9750,7 @@ if (!selected) {
                 </HeaderManager>
                 <hashTree/>
               </hashTree>
-              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Refraction_Undilated RR - DYN RR-234" enabled="true">
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Refraction_Undilated RR - DYN RR-234">
                 <stringProp name="HTTPSampler.domain">${IP}</stringProp>
                 <stringProp name="HTTPSampler.port">443</stringProp>
                 <stringProp name="HTTPSampler.protocol">https</stringProp>
@@ -9823,7 +9823,7 @@ if (!selected) {
                 </HeaderManager>
                 <hashTree/>
               </hashTree>
-              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Refraction_Undilated RR - DYN RR-233" enabled="true">
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Refraction_Undilated RR - DYN RR-233">
                 <stringProp name="HTTPSampler.domain">${IP}</stringProp>
                 <stringProp name="HTTPSampler.port">443</stringProp>
                 <stringProp name="HTTPSampler.protocol">https</stringProp>
@@ -10088,7 +10088,7 @@ if (!selected) {
                 </HeaderManager>
                 <hashTree/>
               </hashTree>
-              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Refraction_Undilated RR - DYN RR-240" enabled="true">
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Refraction_Undilated RR - DYN RR-240">
                 <stringProp name="HTTPSampler.domain">${IP}</stringProp>
                 <stringProp name="HTTPSampler.port">443</stringProp>
                 <stringProp name="HTTPSampler.protocol">https</stringProp>
@@ -16424,14 +16424,14 @@ if (!selected) {
               </hashTree>
             </hashTree>
           </hashTree>
-          <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="Onsight_Masters" enabled="true"/>
+          <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="Onsight_Masters" enabled="false"/>
           <hashTree>
-            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="Onsight_Masters_Clinical" enabled="true">
+            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="Onsight_Masters_Clinical">
               <boolProp name="TransactionController.parent">true</boolProp>
               <boolProp name="TransactionController.includeTimers">false</boolProp>
             </TransactionController>
             <hashTree>
-              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Onsight_Masters_Clinical Master-11" enabled="true">
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Onsight_Masters_Clinical Master-11">
                 <stringProp name="HTTPSampler.domain">${IP}</stringProp>
                 <stringProp name="HTTPSampler.port">443</stringProp>
                 <stringProp name="HTTPSampler.protocol">https</stringProp>
@@ -16510,7 +16510,7 @@ if (!selected) {
                 </UniformRandomTimer>
                 <hashTree/>
               </hashTree>
-              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Onsight_Masters_Clinical Master-7" enabled="true">
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Onsight_Masters_Clinical Master-7">
                 <stringProp name="HTTPSampler.domain">${IP}</stringProp>
                 <stringProp name="HTTPSampler.port">443</stringProp>
                 <stringProp name="HTTPSampler.protocol">https</stringProp>
@@ -16525,7 +16525,7 @@ if (!selected) {
                 </elementProp>
               </HTTPSamplerProxy>
               <hashTree>
-                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
                   <collectionProp name="HeaderManager.headers">
                     <elementProp name="Sec-Fetch-Mode" elementType="Header">
                       <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
@@ -50667,7 +50667,7 @@ if (!selected) {
               </hashTree>
             </hashTree>
           </hashTree>
-          <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="Onsight_Reports" enabled="true"/>
+          <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="Onsight_Reports" enabled="false"/>
           <hashTree>
             <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="Onsight_Reports_Op-Register" enabled="true">
               <boolProp name="TransactionController.parent">true</boolProp>
@@ -64651,7 +64651,7 @@ if (!selected) {
               <hashTree/>
             </hashTree>
           </hashTree>
-          <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="Onsight_Outreach &amp; Complaince Dashboard" enabled="true"/>
+          <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="Onsight_Outreach &amp; Complaince Dashboard" enabled="false"/>
           <hashTree>
             <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="Onsight_Advice-Compliance" enabled="true">
               <boolProp name="TransactionController.parent">true</boolProp>
