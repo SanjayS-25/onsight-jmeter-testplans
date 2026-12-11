@@ -4105,7 +4105,7 @@ if (tmp == &quot;true&quot;)
             <stringProp name="shareMode">shareMode.group</stringProp>
           </CSVDataSet>
           <hashTree/>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="SC01_TC01_Clinical Records _1" enabled="true">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="SC01_TC01_Clinical Records _1">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
@@ -4703,7 +4703,7 @@ if (!selected) {
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Sec-Fetch-Mode" elementType="Header">
                     <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
@@ -4764,7 +4764,7 @@ if (!selected) {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="JSON Extractor" enabled="false">
+              <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="JSON Extractor">
                 <stringProp name="JSONPostProcessor.referenceNames">peid</stringProp>
                 <stringProp name="JSONPostProcessor.jsonPathExprs">$.peId</stringProp>
                 <stringProp name="JSONPostProcessor.match_numbers">1</stringProp>
@@ -4778,23 +4778,23 @@ if (!selected) {
                 <stringProp name="JSONPostProcessor.defaultValues">Userid_Not-Found</stringProp>
               </JSONPostProcessor>
               <hashTree/>
-              <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="JSON Extractor" enabled="false">
+              <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="JSON Extractor">
                 <stringProp name="JSONPostProcessor.referenceNames">mrNo</stringProp>
                 <stringProp name="JSONPostProcessor.jsonPathExprs">$.mrNo</stringProp>
                 <stringProp name="JSONPostProcessor.match_numbers">1</stringProp>
                 <stringProp name="JSONPostProcessor.defaultValues">MrNo_Not-Found</stringProp>
               </JSONPostProcessor>
               <hashTree/>
-              <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="JSON Extractor" enabled="false">
-                <stringProp name="JSONPostProcessor.referenceNames">uid</stringProp>
-                <stringProp name="JSONPostProcessor.jsonPathExprs">$.createdBy</stringProp>
+              <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="JSON Extractor">
+                <stringProp name="JSONPostProcessor.referenceNames">uin</stringProp>
+                <stringProp name="JSONPostProcessor.jsonPathExprs">$.uid</stringProp>
                 <stringProp name="JSONPostProcessor.match_numbers">1</stringProp>
                 <stringProp name="JSONPostProcessor.defaultValues">Userid_Not-Found</stringProp>
               </JSONPostProcessor>
               <hashTree/>
-              <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="JSON Extractor">
-                <stringProp name="JSONPostProcessor.referenceNames">uin;peid;mrNo;visitDate</stringProp>
-                <stringProp name="JSONPostProcessor.jsonPathExprs">$.uid;$.peId;$.mrNo;$.visitDate</stringProp>
+              <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="JSON Extractor" enabled="false">
+                <stringProp name="JSONPostProcessor.referenceNames">uin;peid;mrNo</stringProp>
+                <stringProp name="JSONPostProcessor.jsonPathExprs">$.uid;$.peId;$.mrNo</stringProp>
                 <stringProp name="JSONPostProcessor.match_numbers">1</stringProp>
                 <stringProp name="JSONPostProcessor.defaultValues">NOT_FOUND;NOT_FOUND;NOT_FOUND;NOT_FOUND;NOT_FOUND</stringProp>
               </JSONPostProcessor>
