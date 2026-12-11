@@ -113,7 +113,7 @@
           </elementProp>
           <elementProp name="eventID" elementType="Argument">
             <stringProp name="Argument.name">eventID</stringProp>
-            <stringProp name="Argument.value">27307</stringProp>
+            <stringProp name="Argument.value">26076</stringProp>
             <stringProp name="Argument.metadata">=</stringProp>
           </elementProp>
           <elementProp name="rand" elementType="Argument">
@@ -123,7 +123,7 @@
           </elementProp>
           <elementProp name="const" elementType="Argument">
             <stringProp name="Argument.name">const</stringProp>
-            <stringProp name="Argument.value">5000</stringProp>
+            <stringProp name="Argument.value">10000</stringProp>
             <stringProp name="Argument.metadata">=</stringProp>
           </elementProp>
         </collectionProp>
@@ -169,7 +169,7 @@
         </collectionProp>
       </Arguments>
       <hashTree/>
-      <ConfigTestElement guiclass="HttpDefaultsGui" testclass="ConfigTestElement" testname="HTTP Request Defaults" enabled="true">
+      <ConfigTestElement guiclass="HttpDefaultsGui" testclass="ConfigTestElement" testname="HTTP Request Defaults">
         <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
           <collectionProp name="Arguments.arguments"/>
         </elementProp>
@@ -202,7 +202,7 @@
         </collectionProp>
       </Arguments>
       <hashTree/>
-      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables - 1 Users_5P">
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables - 1 Users_5P" enabled="false">
         <collectionProp name="Arguments.arguments">
           <elementProp name="user" elementType="Argument">
             <stringProp name="Argument.name">user</stringProp>
@@ -282,6 +282,46 @@
         </collectionProp>
       </Arguments>
       <hashTree/>
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables - 100 Users_1000P" enabled="false">
+        <collectionProp name="Arguments.arguments">
+          <elementProp name="user" elementType="Argument">
+            <stringProp name="Argument.name">user</stringProp>
+            <stringProp name="Argument.value">100</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="Loop" elementType="Argument">
+            <stringProp name="Argument.name">Loop</stringProp>
+            <stringProp name="Argument.value">1000</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="usercount" elementType="Argument">
+            <stringProp name="Argument.name">usercount</stringProp>
+            <stringProp name="Argument.value">10000001</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+        </collectionProp>
+      </Arguments>
+      <hashTree/>
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables - 100 Users_2000P">
+        <collectionProp name="Arguments.arguments">
+          <elementProp name="user" elementType="Argument">
+            <stringProp name="Argument.name">user</stringProp>
+            <stringProp name="Argument.value">200</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="Loop" elementType="Argument">
+            <stringProp name="Argument.name">Loop</stringProp>
+            <stringProp name="Argument.value">2000</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="usercount" elementType="Argument">
+            <stringProp name="Argument.name">usercount</stringProp>
+            <stringProp name="Argument.value">1001</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+        </collectionProp>
+      </Arguments>
+      <hashTree/>
       <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Patient_Registration - Onsight ">
         <stringProp name="ThreadGroup.num_threads">${user}</stringProp>
         <intProp name="ThreadGroup.ramp_time">1</intProp>
@@ -327,7 +367,7 @@
             </elementProp>
           </HTTPSamplerProxy>
           <hashTree>
-            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
               <collectionProp name="HeaderManager.headers">
                 <elementProp name="Sec-Fetch-Mode" elementType="Header">
                   <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
