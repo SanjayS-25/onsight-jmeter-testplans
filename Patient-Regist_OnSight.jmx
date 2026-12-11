@@ -103,7 +103,7 @@
           </elementProp>
           <elementProp name="authToken" elementType="Argument">
             <stringProp name="Argument.name">authToken</stringProp>
-            <stringProp name="Argument.value">Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ODY4NyIsImdpdmVuX25hbWUiOiJEZWVwYSBLcmlzaG5hbiIsImZhbWlseV9uYW1lIjoiIiwianRpIjoiZjEwMmJjMjgtNWY1MS00YWRhLTg4MjItOWE2MzVlYzViOTdjIiwidGVuYW50IjoiQVJBVklORCIsInVzZXJfaWQiOiI2ODY4NyIsInVzZXJfZ3VpZCI6IjM3OGI3ZDdmLTFhYTItNDhhOC1hOTE3LWI5M2I1Njg1YzU5OCIsImV4cCI6MTc5NjkwMzUwMiwiaXNzIjoiT25TaWdodEFwcGxpY2F0aW9uIiwiYXVkIjoib3JiaXMtYXBpLXVzZXJzIn0.qJdOxbwybU7AD5PoFw7GFRnKBiJrePemUpSsu4GziMk</stringProp>
+            <stringProp name="Argument.value">Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ODY4NyIsImdpdmVuX25hbWUiOiJEZWVwYSBLcmlzaG5hbiIsImZhbWlseV9uYW1lIjoiIiwianRpIjoiOGE0NDlhNTgtODA3Yi00ZjcyLWE1MmEtMTFlNThiNjJjNjA3IiwidGVuYW50IjoiQVJBVklORCIsInVzZXJfaWQiOiI2ODY4NyIsInVzZXJfZ3VpZCI6IjM3OGI3ZDdmLTFhYTItNDhhOC1hOTE3LWI5M2I1Njg1YzU5OCIsImV4cCI6MTc5Njk5MjY0OSwiaXNzIjoiT25TaWdodEFwcGxpY2F0aW9uIiwiYXVkIjoib3JiaXMtYXBpLXVzZXJzIn0.QfP6A5kk9_8p5DOS2_Wj1H6NrjcoD2q4T-GPvalhMjA</stringProp>
             <stringProp name="Argument.metadata">=</stringProp>
           </elementProp>
           <elementProp name="site" elementType="Argument">
@@ -202,7 +202,7 @@
         </collectionProp>
       </Arguments>
       <hashTree/>
-      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables - 1 Users_5P" enabled="true">
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables - 1 Users_5P">
         <collectionProp name="Arguments.arguments">
           <elementProp name="user" elementType="Argument">
             <stringProp name="Argument.name">user</stringProp>
@@ -396,7 +396,7 @@
               </collectionProp>
             </HeaderManager>
             <hashTree/>
-            <UniformRandomTimer guiclass="UniformRandomTimerGui" testclass="UniformRandomTimer" testname="Uniform Random Timer" enabled="true">
+            <UniformRandomTimer guiclass="UniformRandomTimerGui" testclass="UniformRandomTimer" testname="Uniform Random Timer">
               <stringProp name="ConstantTimer.delay">${const}</stringProp>
               <stringProp name="RandomTimer.range">${rand}</stringProp>
               <stringProp name="TestPlan.comments">Recorded:10310ms</stringProp>
@@ -515,7 +515,7 @@
         <stringProp name="filename"></stringProp>
       </ResultCollector>
       <hashTree/>
-      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree" enabled="true">
+      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree">
         <boolProp name="ResultCollector.error_logging">false</boolProp>
         <objProp>
           <name>saveConfig</name>
