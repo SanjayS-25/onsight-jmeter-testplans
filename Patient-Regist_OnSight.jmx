@@ -103,7 +103,7 @@
           </elementProp>
           <elementProp name="authToken" elementType="Argument">
             <stringProp name="Argument.name">authToken</stringProp>
-            <stringProp name="Argument.value">Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ODY4NyIsImdpdmVuX25hbWUiOiJEZWVwYSBLcmlzaG5hbiIsImZhbWlseV9uYW1lIjoiIiwianRpIjoiNDUzMDdiYmMtMmYwNS00NjFkLTk4M2EtNGU0ZTkwY2FmOTg0IiwidGVuYW50IjoiQVJBVklORCIsInVzZXJfaWQiOiI2ODY4NyIsInVzZXJfZ3VpZCI6IjM3OGI3ZDdmLTFhYTItNDhhOC1hOTE3LWI5M2I1Njg1YzU5OCIsImV4cCI6MTc5NzAwOTM5NSwiaXNzIjoiT25TaWdodEFwcGxpY2F0aW9uIiwiYXVkIjoib3JiaXMtYXBpLXVzZXJzIn0.AUdPYuM9Cq1Hw7zArByrpnMK2wbHfwFoowIbE5mLSwE</stringProp>
+            <stringProp name="Argument.value">Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ODY4NyIsImdpdmVuX25hbWUiOiJEZWVwYSBLcmlzaG5hbiIsImZhbWlseV9uYW1lIjoiIiwianRpIjoiODA3MjhhY2YtMmUzMy00ODlmLTkxYWYtMzFlNmM0ODVlZWEwIiwidGVuYW50IjoiQVJBVklORCIsInVzZXJfaWQiOiI2ODY4NyIsInVzZXJfZ3VpZCI6IjM3OGI3ZDdmLTFhYTItNDhhOC1hOTE3LWI5M2I1Njg1YzU5OCIsImV4cCI6MTc5NzAxMjUyNCwiaXNzIjoiT25TaWdodEFwcGxpY2F0aW9uIiwiYXVkIjoib3JiaXMtYXBpLXVzZXJzIn0.kn1md9Lsddyvv8uMapUm1pGMChDlqGwI-NpByKEVfYA</stringProp>
             <stringProp name="Argument.metadata">=</stringProp>
           </elementProp>
           <elementProp name="site" elementType="Argument">
