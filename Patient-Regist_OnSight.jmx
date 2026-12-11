@@ -103,7 +103,7 @@
           </elementProp>
           <elementProp name="authToken" elementType="Argument">
             <stringProp name="Argument.name">authToken</stringProp>
-            <stringProp name="Argument.value">Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ODY4NyIsImdpdmVuX25hbWUiOiJEZWVwYSBLcmlzaG5hbiIsImZhbWlseV9uYW1lIjoiIiwianRpIjoiOGE0NDlhNTgtODA3Yi00ZjcyLWE1MmEtMTFlNThiNjJjNjA3IiwidGVuYW50IjoiQVJBVklORCIsInVzZXJfaWQiOiI2ODY4NyIsInVzZXJfZ3VpZCI6IjM3OGI3ZDdmLTFhYTItNDhhOC1hOTE3LWI5M2I1Njg1YzU5OCIsImV4cCI6MTc5Njk5MjY0OSwiaXNzIjoiT25TaWdodEFwcGxpY2F0aW9uIiwiYXVkIjoib3JiaXMtYXBpLXVzZXJzIn0.QfP6A5kk9_8p5DOS2_Wj1H6NrjcoD2q4T-GPvalhMjA</stringProp>
+            <stringProp name="Argument.value">Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ODY4NyIsImdpdmVuX25hbWUiOiJEZWVwYSBLcmlzaG5hbiIsImZhbWlseV9uYW1lIjoiIiwianRpIjoiNDUzMDdiYmMtMmYwNS00NjFkLTk4M2EtNGU0ZTkwY2FmOTg0IiwidGVuYW50IjoiQVJBVklORCIsInVzZXJfaWQiOiI2ODY4NyIsInVzZXJfZ3VpZCI6IjM3OGI3ZDdmLTFhYTItNDhhOC1hOTE3LWI5M2I1Njg1YzU5OCIsImV4cCI6MTc5NzAwOTM5NSwiaXNzIjoiT25TaWdodEFwcGxpY2F0aW9uIiwiYXVkIjoib3JiaXMtYXBpLXVzZXJzIn0.AUdPYuM9Cq1Hw7zArByrpnMK2wbHfwFoowIbE5mLSwE</stringProp>
             <stringProp name="Argument.metadata">=</stringProp>
           </elementProp>
           <elementProp name="site" elementType="Argument">
@@ -478,7 +478,7 @@
         <stringProp name="filename"></stringProp>
       </ResultCollector>
       <hashTree/>
-      <ResultCollector guiclass="StatVisualizer" testclass="ResultCollector" testname="Aggregate Report" enabled="true">
+      <ResultCollector guiclass="StatVisualizer" testclass="ResultCollector" testname="Aggregate Report">
         <boolProp name="ResultCollector.error_logging">false</boolProp>
         <objProp>
           <name>saveConfig</name>
