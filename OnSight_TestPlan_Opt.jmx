@@ -215,7 +215,7 @@
         </collectionProp>
       </Arguments>
       <hashTree/>
-      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables - Trail" enabled="true">
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables - Trail">
         <collectionProp name="Arguments.arguments">
           <elementProp name="URL" elementType="Argument">
             <stringProp name="Argument.name">URL</stringProp>
@@ -8352,7 +8352,7 @@ if (!selected) {
               <hashTree/>
             </hashTree>
           </hashTree>
-          <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="Create Refraction_ 10 to 14" enabled="true"/>
+          <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="Create Refraction_ 10 to 14"/>
           <hashTree>
             <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="SC01_TC10_Create Refraction_DYN RR" enabled="true">
               <boolProp name="TransactionController.parent">true</boolProp>
@@ -11936,7 +11936,7 @@ if (!selected) {
                 <hashTree/>
               </hashTree>
             </hashTree>
-            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="SC01_TC12_Create Refraction_Sub RR NV" enabled="true">
+            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="SC01_TC12_Create Refraction_Sub RR NV">
               <boolProp name="TransactionController.parent">true</boolProp>
               <boolProp name="TransactionController.includeTimers">false</boolProp>
             </TransactionController>
@@ -13290,85 +13290,6 @@ if (!selected) {
                     <elementProp name="Content-Language" elementType="Header">
                       <stringProp name="Header.name">Content-Language</stringProp>
                       <stringProp name="Header.value">en</stringProp>
-                    </elementProp>
-                    <elementProp name="Sec-Fetch-Dest" elementType="Header">
-                      <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
-                      <stringProp name="Header.value">empty</stringProp>
-                    </elementProp>
-                  </collectionProp>
-                </HeaderManager>
-                <hashTree/>
-              </hashTree>
-              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Refraction_Undilated RR - Sub RR NV-284" enabled="true">
-                <stringProp name="HTTPSampler.domain">accounts.google.com</stringProp>
-                <stringProp name="HTTPSampler.port">443</stringProp>
-                <stringProp name="HTTPSampler.protocol">https</stringProp>
-                <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
-                <stringProp name="HTTPSampler.path">/RotateCookies</stringProp>
-                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
-                <stringProp name="HTTPSampler.method">POST</stringProp>
-                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
-                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
-                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
-                  <collectionProp name="Arguments.arguments">
-                    <elementProp name="" elementType="HTTPArgument">
-                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
-                      <stringProp name="Argument.value">[658,&quot;-4620733392998143296&quot;]</stringProp>
-                      <stringProp name="Argument.metadata">=</stringProp>
-                    </elementProp>
-                  </collectionProp>
-                </elementProp>
-              </HTTPSamplerProxy>
-              <hashTree>
-                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
-                  <collectionProp name="HeaderManager.headers">
-                    <elementProp name="Sec-Fetch-Mode" elementType="Header">
-                      <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
-                      <stringProp name="Header.value">same-origin</stringProp>
-                    </elementProp>
-                    <elementProp name="Referer" elementType="Header">
-                      <stringProp name="Header.name">Referer</stringProp>
-                      <stringProp name="Header.value">https://accounts.google.com/RotateCookiesPage?og_pid=658&amp;rot=3&amp;origin=https%3A%2F%2Fgemini.google.com&amp;exp_id=0</stringProp>
-                    </elementProp>
-                    <elementProp name="Sec-Fetch-Site" elementType="Header">
-                      <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
-                      <stringProp name="Header.value">same-origin</stringProp>
-                    </elementProp>
-                    <elementProp name="Accept-Language" elementType="Header">
-                      <stringProp name="Header.name">Accept-Language</stringProp>
-                      <stringProp name="Header.value">en-US,en;q=0.9</stringProp>
-                    </elementProp>
-                    <elementProp name="Origin" elementType="Header">
-                      <stringProp name="Header.name">Origin</stringProp>
-                      <stringProp name="Header.value">https://accounts.google.com</stringProp>
-                    </elementProp>
-                    <elementProp name="Priority" elementType="Header">
-                      <stringProp name="Header.name">Priority</stringProp>
-                      <stringProp name="Header.value">u=4</stringProp>
-                    </elementProp>
-                    <elementProp name="Pragma" elementType="Header">
-                      <stringProp name="Header.name">Pragma</stringProp>
-                      <stringProp name="Header.value">no-cache</stringProp>
-                    </elementProp>
-                    <elementProp name="Accept" elementType="Header">
-                      <stringProp name="Header.name">Accept</stringProp>
-                      <stringProp name="Header.value">*/*</stringProp>
-                    </elementProp>
-                    <elementProp name="Content-Type" elementType="Header">
-                      <stringProp name="Header.name">Content-Type</stringProp>
-                      <stringProp name="Header.value">application/json</stringProp>
-                    </elementProp>
-                    <elementProp name="Cache-Control" elementType="Header">
-                      <stringProp name="Header.name">Cache-Control</stringProp>
-                      <stringProp name="Header.value">no-cache</stringProp>
-                    </elementProp>
-                    <elementProp name="Accept-Encoding" elementType="Header">
-                      <stringProp name="Header.name">Accept-Encoding</stringProp>
-                      <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
-                    </elementProp>
-                    <elementProp name="User-Agent" elementType="Header">
-                      <stringProp name="Header.name">User-Agent</stringProp>
-                      <stringProp name="Header.value">Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0</stringProp>
                     </elementProp>
                     <elementProp name="Sec-Fetch-Dest" elementType="Header">
                       <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
