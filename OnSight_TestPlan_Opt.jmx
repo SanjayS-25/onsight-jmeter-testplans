@@ -67116,7 +67116,7 @@ log.info(&quot;✅ Patient claim map cleared — ready for fresh run&quot;)</str
         <stringProp name="classname">org.apache.jmeter.visualizers.backend.influxdb.InfluxdbBackendListenerClient</stringProp>
       </BackendListener>
       <hashTree/>
-      <ResultCollector guiclass="SummaryReport" testclass="ResultCollector" testname="Summary Report" enabled="true">
+      <ResultCollector guiclass="SummaryReport" testclass="ResultCollector" testname="Summary Report">
         <boolProp name="ResultCollector.error_logging">false</boolProp>
         <objProp>
           <name>saveConfig</name>
@@ -67150,11 +67150,11 @@ log.info(&quot;✅ Patient claim map cleared — ready for fresh run&quot;)</str
             <connectTime>true</connectTime>
           </value>
         </objProp>
-        <stringProp name="filename">E:\apache-jmeter-5.6.3\bin\JMeter_Scripts\OnSight-Testplan-Parameters\Reports\Summary\Dec-10\Users_OSG.jtl</stringProp>
+        <stringProp name="filename">E:\apache-jmeter-5.6.3\bin\JMeter_Scripts\OnSight-Testplan-Parameters\Reports\Summary\Dec-11\Users_OSG.jtl</stringProp>
         <stringProp name="TestPlan.comments">Onsight</stringProp>
       </ResultCollector>
       <hashTree/>
-      <ResultCollector guiclass="StatVisualizer" testclass="ResultCollector" testname="Aggregate Report" enabled="true">
+      <ResultCollector guiclass="StatVisualizer" testclass="ResultCollector" testname="Aggregate Report">
         <boolProp name="ResultCollector.error_logging">false</boolProp>
         <objProp>
           <name>saveConfig</name>
@@ -67188,7 +67188,7 @@ log.info(&quot;✅ Patient claim map cleared — ready for fresh run&quot;)</str
             <connectTime>true</connectTime>
           </value>
         </objProp>
-        <stringProp name="filename">E:\apache-jmeter-5.6.3\bin\JMeter_Scripts\OnSight-Testplan-Parameters\Reports\Agg\Dec-10\Users_OSG.jtl</stringProp>
+        <stringProp name="filename">E:\apache-jmeter-5.6.3\bin\JMeter_Scripts\OnSight-Testplan-Parameters\Reports\Agg\Dec-11\Users_OSG.jtl</stringProp>
         <stringProp name="TestPlan.comments">Onsight</stringProp>
       </ResultCollector>
       <hashTree/>
@@ -67229,7 +67229,7 @@ log.info(&quot;✅ Patient claim map cleared — ready for fresh run&quot;)</str
         <stringProp name="filename"></stringProp>
       </ResultCollector>
       <hashTree/>
-      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree" enabled="true">
+      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree">
         <boolProp name="ResultCollector.error_logging">false</boolProp>
         <objProp>
           <name>saveConfig</name>
