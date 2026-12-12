@@ -103,7 +103,7 @@
           </elementProp>
           <elementProp name="authToken" elementType="Argument">
             <stringProp name="Argument.name">authToken</stringProp>
-            <stringProp name="Argument.value">Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ODY4NyIsImdpdmVuX25hbWUiOiJEZWVwYSBLcmlzaG5hbiIsImZhbWlseV9uYW1lIjoiIiwianRpIjoiODA3MjhhY2YtMmUzMy00ODlmLTkxYWYtMzFlNmM0ODVlZWEwIiwidGVuYW50IjoiQVJBVklORCIsInVzZXJfaWQiOiI2ODY4NyIsInVzZXJfZ3VpZCI6IjM3OGI3ZDdmLTFhYTItNDhhOC1hOTE3LWI5M2I1Njg1YzU5OCIsImV4cCI6MTc5NzAxMjUyNCwiaXNzIjoiT25TaWdodEFwcGxpY2F0aW9uIiwiYXVkIjoib3JiaXMtYXBpLXVzZXJzIn0.kn1md9Lsddyvv8uMapUm1pGMChDlqGwI-NpByKEVfYA</stringProp>
+            <stringProp name="Argument.value">Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ODY4NyIsImdpdmVuX25hbWUiOiJEZWVwYSBLcmlzaG5hbiIsImZhbWlseV9uYW1lIjoiIiwianRpIjoiMGU2YzQzMmItZjhiOS00NWViLWI2OTQtZTk2ZWQxN2I5M2RjIiwidGVuYW50IjoiQVJBVklORCIsInVzZXJfaWQiOiI2ODY4NyIsInVzZXJfZ3VpZCI6IjM3OGI3ZDdmLTFhYTItNDhhOC1hOTE3LWI5M2I1Njg1YzU5OCIsImV4cCI6MTc5NzA3NzY4MCwiaXNzIjoiT25TaWdodEFwcGxpY2F0aW9uIiwiYXVkIjoib3JiaXMtYXBpLXVzZXJzIn0.yoFEjuayYuRp3IMCmEyxByHXoT92AaeGpM4E4b9eRgw</stringProp>
             <stringProp name="Argument.metadata">=</stringProp>
           </elementProp>
           <elementProp name="site" elementType="Argument">
@@ -176,7 +176,7 @@
         <stringProp name="HTTPSampler.implementation"></stringProp>
       </ConfigTestElement>
       <hashTree/>
-      <CookieManager guiclass="CookiePanel" testclass="CookieManager" testname="HTTP Cookie Manager" enabled="true">
+      <CookieManager guiclass="CookiePanel" testclass="CookieManager" testname="HTTP Cookie Manager">
         <collectionProp name="CookieManager.cookies"/>
         <boolProp name="CookieManager.clearEachIteration">false</boolProp>
         <boolProp name="CookieManager.controlledByThreadGroup">false</boolProp>
@@ -262,7 +262,7 @@
         </collectionProp>
       </Arguments>
       <hashTree/>
-      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables - 100 Users_500P" enabled="false">
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables - 100 Users_500P">
         <collectionProp name="Arguments.arguments">
           <elementProp name="user" elementType="Argument">
             <stringProp name="Argument.name">user</stringProp>
@@ -302,7 +302,7 @@
         </collectionProp>
       </Arguments>
       <hashTree/>
-      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables - 100 Users_2000P">
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables - 100 Users_2000P" enabled="false">
         <collectionProp name="Arguments.arguments">
           <elementProp name="user" elementType="Argument">
             <stringProp name="Argument.name">user</stringProp>
@@ -482,7 +482,7 @@
         <stringProp name="filename"></stringProp>
       </ResultCollector>
       <hashTree/>
-      <ResultCollector guiclass="SummaryReport" testclass="ResultCollector" testname="Summary Report" enabled="true">
+      <ResultCollector guiclass="SummaryReport" testclass="ResultCollector" testname="Summary Report">
         <boolProp name="ResultCollector.error_logging">false</boolProp>
         <objProp>
           <name>saveConfig</name>
